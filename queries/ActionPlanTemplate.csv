@@ -1,0 +1,6 @@
+"Id","Name","ActionPlanType","TargetEntityType","Category","Status","UniqueName"
+"0PRDd000000GotROAS","Demo","Retail","Visit","","Draft","Demo_752cea9b_d870_11f0_9af8_b336028d74e6"
+"0PRDd000000GotbOAC","Inspection","Retail","Visit","","Draft","Inspection_5528b9b7_d879_11f0_b7f9_a520f49b2540"
+"0PRDd000000GotlOAC","Test Document Checklist","Industries","Account","","Draft","Test_Document_Checklist_eb2f7bff_d87b_11f0_990b_65e6a4f69887"
+"0PRDd000000GotqOAC","Food Service Inspection","Retail","Visit","","Draft","Food_Service_Inspection_4b5cf1f8_d90d_11f0_b140_3369d15ca090"
+"0PRDd000000GotvOAC","Sewage Management System Inspection","Retail","Visit","","Draft","Sewage_Management_System_Inspection_3582548e_d920_11f0_b321_4dab8bf93212"

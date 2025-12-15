@@ -1,0 +1,1 @@
+SELECT Id, Description, DataType, Name FROM AssessmentIndicatorDefinition

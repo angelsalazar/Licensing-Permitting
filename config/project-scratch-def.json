@@ -1,0 +1,32 @@
+{
+  "orgName": "angel company",
+  "edition": "Enterprise",
+  "features": [
+    "EnableSetPasswordInApi",
+    "PersonAccounts",
+    "Communities",
+    "DocGen",
+    "DocGenDesigner",
+    "DocGenInd",
+    "OmnistudioDesigner",
+    "OmnistudioRuntime",
+    "DocumentChecklist",
+    "DocumentReaderPageLimit",
+    "InvestigativeCaseManagement:5",
+    "IndustriesActionPlan",
+    "IndustriesCompliantDataSharing",
+    "PublicSectorAccess",
+    "PublicSectorApplicationUsageCreditsAddOn",
+    "PublicSectorSiteTemplate",
+    "ServiceCloud",
+    "ServiceUser"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "mobileSettings": {
+      "enableS1EncryptedStoragePref2": false
+    }
+  }
+}

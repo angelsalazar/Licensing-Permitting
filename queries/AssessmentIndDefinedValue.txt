@@ -1,0 +1,1 @@
+SELECT Id, AssessmentIndicatorDefinitionId, SequenceNumber, Value FROM AssessmentIndDefinedValue
